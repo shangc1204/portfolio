@@ -123,7 +123,7 @@ locales:
           header: |-
             Reviewer:
           content: |-
-            **Academic Journal**: Physical Review Letters; PRX Energy; Physical Review Applied; Physical Review A; Physical Review B; Physical Review E; APS Open Science; Scientific Reports; Advanced Quantum Technologies; Nanophotonics; Advances in Mathematical Physics; International Journal of Theoretical Physics; Physica A: Statistical Mechanics and its Applications; Optical and Quantum Electronics; Journal of the Optical Society of America B; The European Physical Journal Plus; Optical Review; Discover Physics; Mathematics; Discover Optics and Photonics; New Journal of Physics.
+            **Academic Journal**: Physical Review Letters; PRX Energy; Physical Review Applied; Physical Review A; Physical Review B; Physical Review E; APS Open Science; Scientific Reports; Physica Scripta; Advanced Quantum Technologies; Nanophotonics; Advances in Mathematical Physics; International Journal of Theoretical Physics; Physica A: Statistical Mechanics and its Applications; Optical and Quantum Electronics; Journal of the Optical Society of America B; The European Physical Journal Plus; Optical Review; Discover Physics; Mathematics; Discover Optics and Photonics; New Journal of Physics.
           actions:
             - label: See my ORCiD profile for more details
               link: https://orcid.org/0000-0001-8393-2329
@@ -175,14 +175,21 @@ locales:
             This work received the [Best Poster Award](http://en.baqis.ac.cn/news/detail/?cid=1764) at the 5th International Symposium on Quantum Physics and Quantum Information Sciences (QPQIS-2023), Beijing, China. This work is currently under review at _PRA Letter_. {.desc}
 
           - |-
-            [Rohit Kumar Shukla and ==Cheng Shang==, _Many-Body Structural Effects in Periodically Driven Quantum Batteries_, **arXiv**:2603.03883.](https://arxiv.org/abs/2603.03883){.plain}
+            [==Cheng Shang==, Donghoon Kim, and Tomotaka Kuwahara, _Dipole Constraints on Dynamical Locality in Stark Fermion Chains_, **arXiv**:2612.05813.](https://arxiv.org/abs/2612.05813){.plain}
 
-            This work study how many-body structure affects charging optimization under a periodic driving protocol, showing that integrability breaking and long-range interactions serve as key points for improving the QBs charging performance. This manuscript is currently under review at _Physical Review Letter_. {.desc}
+            We develop a rigorous framework for dipole constraints on dynamical locality in Stark fermion chains, demonstrating that particle confinement does not imply information localization. {.desc}
 
           - |-
             [Carla Rubiliani, ==Cheng Shang==, and Tomotaka Kuwahara, _Lieb-Robinson Light Cones in Long-Range Bosonic Systems_, **arXiv**:2611.00776.](https://arxiv.org/abs/2611.00776){.plain}
 
-            I am a co-first author and co-corresponding author. This work derives upper bounds on information propagation in long-range bosonic systems and establishes lower bounds through explicit quantum state-transfer protocols. Where the bounds match in their leading power-law exponents, they determine the leading scaling of the optimal light cone and reveal its underlying physical mechanism. {.desc}
+            I am a co-first author and co-corresponding author. This work derives upper bounds on information propagation in long-range bosonic systems and establishes lower bounds through explicit quantum state-transfer protocols. Where the bounds match in their leading power-law exponents, they determine the leading scaling of the optimal light cone and reveal its underlying physical mechanism. This manuscript is currently under review at _Physical Review Letter_. {.desc}
+
+          - |-
+            [Rohit Kumar Shukla and ==Cheng Shang==, _Many-Body Structural Effects in Periodically Driven Quantum Batteries_, **arXiv**:2603.03883.](https://arxiv.org/abs/2603.03883){.plain}
+
+            This work study how many-body structure affects charging optimization under a periodic driving protocol, showing that integrability breaking and long-range interactions serve as key points for improving the QBs charging performance. This manuscript is currently under review at _Physical Review Letter_. {.desc}
+
+          
 
       - type: markdown
         id: academic-activities
