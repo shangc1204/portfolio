@@ -185,7 +185,7 @@ locales:
             I am a co-first author and co-corresponding author. This work derives upper bounds on information propagation in long-range bosonic systems and establishes lower bounds through explicit quantum state-transfer protocols. Where the bounds match in their leading power-law exponents, they determine the leading scaling of the optimal light cone and reveal its underlying physical mechanism. This manuscript is currently under review at _Physical Review Letter_. {.desc}
 
           - |-
-            [==Cheng Shang==, Donghoon Kim, and Tomotaka Kuwahara, _Polynomial and almost-linear light cones in lattice φ⁴ systems_, **arXiv**:2612.09592.](https://arxiv.org/abs/2612.09592){.plain}
+            [==Cheng Shang==, Donghoon Kim, and Tomotaka Kuwahara, _Polynomial and almost-linear light cones in lattice φ⁴ systems_, **arXiv**:2612.09592 (2026).](https://arxiv.org/abs/2612.09592){.plain}
 
             This work proves an almost-linear light cone for stationary states, including ground states, without assuming a uniform spectral gap. We also extend our results to higher-order polynomial potentials and establish the efficiency of digital quantum simulation of lattice quantum field theories. {.desc} 
 
