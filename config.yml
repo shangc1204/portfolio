@@ -137,7 +137,7 @@ locales:
           - |-
             [Zhi-Guang Lu, Guo-Qing Tian, Xin-You Lü, and ==Cheng Shang==, _Topological Quantum Batteries_, **Phys. Rev. Lett.** **134**, 180401 (2025).](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.180401){.plain}
 
-            This paper was recognized as a [Web of Science Highly Cited Paper](https://webofscience.clarivate.cn/wos/woscc/full-record/WOS:001492852700004), ranking among the top 1% in Physics in 2025 and 2026, and was also cited in Nature Reviews Physics 8, 115 (2026). Moreover, this work was featured in [PRL Trending](https://x.com/PhysRevLett/status/1924474721149542443), highlighted in a Press Release by [RIKEN](https://www.riken.jp/en/news_pubs/research_news/pr/2025/20250513_2/index.html), and presented as an Invited Talk at the [21st International Workshop on Pseudo-Hermitian Hamiltonians in Quantum Physics (PHHQP-XXI)](https://events.physics.uoc.gr/event/1/page/5-speakers), Chania, Greece. To date, this study has 185 citations on Google Scholar. {.desc}
+            This paper was recognized as a [Web of Science Highly Cited Paper](https://webofscience.clarivate.cn/wos/woscc/full-record/WOS:001492852700004), ranking among the top 1% in Physics in 2025 and 2026, and was also cited in Nature Reviews Physics 8, 115 (2026). Moreover, this work was featured in [PRL Trending](https://x.com/PhysRevLett/status/1924474721149542443), highlighted in a Press Release by [RIKEN](https://www.riken.jp/en/news_pubs/research_news/pr/2025/20250513_2/index.html), and presented as an Invited Talk at the [21st International Workshop on Pseudo-Hermitian Hamiltonians in Quantum Physics (PHHQP-XXI)](https://events.physics.uoc.gr/event/1/page/5-speakers), Chania, Greece. To date, this study has 186 citations on Google Scholar. {.desc}
           
           - |-
             [Donghoon Kim, Yusuke Kimura, Hugo Mackay, Yosuke Mitsuhashi, Hideaki Nishikawa, Carla Rubiliani, ==Cheng Shang==, Ayumi Ukai, and Tomotaka Kuwahara, _Spectral Small-Incremental-Entangling: Breaking Quasi-Polynomial Complexity Barriers in Long-Range Interacting Systems_, **Phys. Rev. X** **16**, 041035 (2026).](https://doi.org/10.1103/8fcr-5tf4){.plain}
@@ -170,22 +170,27 @@ locales:
         icon: clock-rotate-left
         data:
           - |-
-            [==Cheng Shang==, Zhi-Guang Lu, Hayato Kinkawa, and Tomotaka Kuwahara, _Operator Spreading and Information Propagation: Equivalence and Beyond_, **arXiv**:2505.07955.](https://arxiv.org/abs/2505.07955){.plain}
+            [==Cheng Shang==, Zhi-Guang Lu, Hayato Kinkawa, and Tomotaka Kuwahara, _Operator Spreading and Information Propagation: Equivalence and Beyond_, **arXiv**:2505.07955 (2025).](https://arxiv.org/abs/2505.07955){.plain}
 
             This work received the [Best Poster Award](http://en.baqis.ac.cn/news/detail/?cid=1764) at the 5th International Symposium on Quantum Physics and Quantum Information Sciences (QPQIS-2023), Beijing, China. This work is currently under review at _PRA Letter_. {.desc}
 
           - |-
-            [==Cheng Shang==, Donghoon Kim, and Tomotaka Kuwahara, _Dipole Constraints on Dynamical Locality in Stark Fermion Chains_, **arXiv**:2612.05813.](https://arxiv.org/abs/2612.05813){.plain}
+            [==Cheng Shang==, Donghoon Kim, and Tomotaka Kuwahara, _Dipole Constraints on Dynamical Locality in Stark Fermion Chains_, **arXiv**:2612.05813 (2026).](https://arxiv.org/abs/2612.05813){.plain}
 
             We develop a rigorous framework to elucidate how dipole constraints shape dynamical locality in Stark fermion chains, demonstrating that particle confinement does not imply information localization. {.desc}
 
           - |-
-            [Carla Rubiliani, ==Cheng Shang==, and Tomotaka Kuwahara, _Lieb-Robinson Light Cones in Long-Range Bosonic Systems_, **arXiv**:2611.00776.](https://arxiv.org/abs/2611.00776){.plain}
+            [Carla Rubiliani, ==Cheng Shang==, and Tomotaka Kuwahara, _Lieb-Robinson Light Cones in Long-Range Bosonic Systems_, **arXiv**:2611.00776 (2026).](https://arxiv.org/abs/2611.00776){.plain}
 
             I am a co-first author and co-corresponding author. This work derives upper bounds on information propagation in long-range bosonic systems and establishes lower bounds through explicit quantum state-transfer protocols. Where the bounds match in their leading power-law exponents, they determine the leading scaling of the optimal light cone and reveal its underlying physical mechanism. This manuscript is currently under review at _Physical Review Letter_. {.desc}
 
           - |-
-            [Rohit Kumar Shukla and ==Cheng Shang==, _Many-Body Structural Effects in Periodically Driven Quantum Batteries_, **arXiv**:2603.03883.](https://arxiv.org/abs/2603.03883){.plain}
+            [==Cheng Shang==, Donghoon Kim, and Tomotaka Kuwahara, _Polynomial and almost-linear light cones in lattice φ⁴ systems_, **arXiv**:2612.09592.](https://arxiv.org/abs/2612.09592){.plain}
+
+            This work proves an almost-linear light cone for stationary states, including ground states, without assuming a uniform spectral gap. We also extend our results to higher-order polynomial potentials and establish the efficiency of digital quantum simulation of lattice quantum field theories. {.desc} 
+
+          - |-
+            [Rohit Kumar Shukla and ==Cheng Shang==, _Many-Body Structural Effects in Periodically Driven Quantum Batteries_, **arXiv**:2603.03883 (2026).](https://arxiv.org/abs/2603.03883){.plain}
 
             This work study how many-body structure affects charging optimization under a periodic driving protocol, showing that integrability breaking and long-range interactions serve as key points for improving the QBs charging performance. This manuscript is currently under review at _Physical Review Letter_. {.desc}
 
