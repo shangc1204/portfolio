@@ -123,7 +123,7 @@ locales:
           header: |-
             Reviewer:
           content: |-
-            **Academic Journal**: Physical Review Letters; PRX Energy; Physical Review Applied; Physical Review A; Physical Review B; Physical Review E; APS Open Science; Scientific Reports; Physica Scripta; Advanced Quantum Technologies; Nanophotonics; Advances in Mathematical Physics; International Journal of Theoretical Physics; Physica A: Statistical Mechanics and its Applications; Optical and Quantum Electronics; Journal of the Optical Society of America B; The European Physical Journal Plus; Optical Review; Discover Physics; Mathematics; Discover Optics and Photonics; New Journal of Physics.
+            **Academic Journal**: Physical Review Letters; PRX Energy; Physical Review Applied; Physical Review A; Physical Review B; Physical Review E; APS Open Science; Scientific Reports; Physica Scripta; Advanced Quantum Technologies; Nanophotonics; Advances in Mathematical Physics; International Journal of Theoretical Physics; Physica A: Statistical Mechanics and its Applications; Optical and Quantum Electronics; Journal of the Optical Society of America B; The European Physical Journal Plus; Optical Review; Discover Physics; Mathematics; Discover Optics and Photonics; New Journal of Physics; Academia Quantum.
           actions:
             - label: See my ORCiD profile for more details
               link: https://orcid.org/0000-0001-8393-2329
@@ -157,7 +157,7 @@ locales:
           - |-
             [H. Z. Shen, ==Cheng Shang==, Y. H. Zhou, and X. X. Yi, _Unconventional single-photon blockade in non-Markovian systems_, **Phys. Rev. A** **98**(2), 023856 (2018).](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.98.023856){.plain}
 
-            To date, this work has received 147 citations on Google Scholar. {.desc}
+            To date, this work has received 150 citations on Google Scholar. {.desc}
 
           - |-
             [H. Z. Shen, X. C. Zhang, L. Y. Ning, Zhi-Guang Lu, Yan-Hui Zhou, and ==Cheng Shang==, _Higher-order Exceptional Points Induced by Non-Markovian Environments_, **Laser & Photonics Reviews** 20, e71535 (2026).](https://doi.org/10.1002/lpor.71535){.plain}
