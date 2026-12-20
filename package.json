@@ -2,6 +2,7 @@
   "name": "cheng-shang-portfolio",
   "version": "0.0.0",
   "private": true,
+  "license": "MIT",
   "author": {
     "name": "Cheng Shang"
   },
@@ -10,13 +11,18 @@
     "url": "https://github.com/shangc1204/portfolio.git"
   },
   "type": "module",
+  "imports": {
+    "#helper": "./src/helper.ts",
+    "#types": "./src/types/index.ts"
+  },
   "scripts": {
     "build": "tsc --noEmit && vite build",
     "clean": "rimraf dist",
     "dev": "vite",
     "lint": "oxlint --fix && oxfmt",
     "lint:check": "oxlint && oxfmt --check",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "vitest run"
   },
   "dependencies": {
     "@iconify/react": "^6.0.5",
@@ -32,25 +38,24 @@
     "@types/js-yaml": "^4.0.9",
     "@types/markdown-it": "^14.2.0",
     "@types/node": "24.19.5",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.1",
+    "ajv": "^8.20.0",
+    "image-size": "2.4.0",
     "js-yaml": "5.6.0",
     "markdown-it": "^15.0.3",
     "nano-staged": "^1.0.2",
     "oxc-config-hope": "0.3.15",
-    "oxfmt": "0.82.0",
-    "oxlint": "1.97.0",
-    "oxlint-tsgolint": "7.0.2009",
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
+    "oxlint-tsgolint": "7.1.2000",
     "rimraf": "6.1.5",
     "tailwindcss": "4.3.5",
-    "typescript": "~7.0.2",
+    "typescript": "~7.1.0",
     "unrun": "0.3.1",
-    "vite": "8.4.2"
-  },
-  "nano-staged": {
-    "**/*": "oxfmt --no-error-on-unmatched-pattern",
-    "*.{js,ts}": "oxlint --fix"
+    "vite": "8.4.4",
+    "vitest": "^5.1.2"
   },
   "devEngines": {
     "packageManager": {
@@ -60,8 +65,9 @@
     },
     "runtime": {
       "name": "node",
-      "version": "^22.23.4 || ^24.22.1 || ^26.12.1",
+      "version": "^22.23.4 || ^24.22.1 || ^26.13.0",
       "onFail": "error"
     }
-  }
+  },
+  "packageManager": "pnpm@12.29.0"
 }
